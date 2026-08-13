@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <style>
+    .box{fill:#fff;stroke:#4f46e5;stroke-width:2;rx:14}
+    .text{font-family:Arial,sans-serif;font-size:20px;fill:#172033;text-anchor:middle}
+    .small{font-family:Arial,sans-serif;font-size:16px;fill:#667085;text-anchor:middle}
+    .line{stroke:#667085;stroke-width:2;fill:none;marker-end:url(#arrow)}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#667085"/>
+    </marker>
+  </defs>
+  <rect x="470" y="30" width="260" height="70" class="box"/>
+  <text x="600" y="72" class="text">Início / Abrir Kanban</text>
+
+  <rect x="470" y="150" width="260" height="70" class="box"/>
+  <text x="600" y="192" class="text">Visualizar tarefas</text>
+
+  <rect x="70" y="300" width="240" height="85" class="box"/>
+  <text x="190" y="337" class="text">Criar tarefa</text>
+  <text x="190" y="362" class="small">Título + descrição + status</text>
+
+  <rect x="350" y="300" width="240" height="85" class="box"/>
+  <text x="470" y="337" class="text">Editar tarefa</text>
+  <text x="470" y="362" class="small">Alterar dados</text>
+
+  <rect x="630" y="300" width="240" height="85" class="box"/>
+  <text x="750" y="337" class="text">Mover tarefa</text>
+  <text x="750" y="362" class="small">Drag &amp; drop ou botão</text>
+
+  <rect x="910" y="300" width="220" height="85" class="box"/>
+  <text x="1020" y="337" class="text">Excluir tarefa</text>
+  <text x="1020" y="362" class="small">Confirmar exclusão</text>
+
+  <rect x="410" y="500" width="380" height="85" class="box"/>
+  <text x="600" y="537" class="text">API REST em Go</text>
+  <text x="600" y="562" class="small">GET / POST / PUT / DELETE</text>
+
+  <rect x="410" y="640" width="380" height="70" class="box"/>
+  <text x="600" y="682" class="text">Atualizar Kanban / Persistir</text>
+
+  <path d="M600 100 L600 150" class="line"/>
+  <path d="M600 220 L600 270 L190 270 L190 300" class="line"/>
+  <path d="M600 270 L470 300" class="line"/>
+  <path d="M600 270 L750 300" class="line"/>
+  <path d="M600 270 L1020 300" class="line"/>
+  <path d="M190 385 L190 450 L500 450 L500 500" class="line"/>
+  <path d="M470 385 L470 500" class="line"/>
+  <path d="M750 385 L750 450 L700 450 L700 500" class="line"/>
+  <path d="M1020 385 L1020 450 L700 450 L700 500" class="line"/>
+  <path d="M600 585 L600 640" class="line"/>
+</svg>

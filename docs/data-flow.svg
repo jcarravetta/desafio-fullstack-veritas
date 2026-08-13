@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500">
+  <style>
+    .box{fill:#fff;stroke:#4f46e5;stroke-width:2;rx:14}
+    .text{font-family:Arial,sans-serif;font-size:21px;fill:#172033;text-anchor:middle}
+    .small{font-family:Arial,sans-serif;font-size:16px;fill:#667085;text-anchor:middle}
+    .line{stroke:#667085;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L10,3 z" fill="#667085"/>
+    </marker>
+  </defs>
+  <rect x="60" y="170" width="260" height="120" class="box"/>
+  <text x="190" y="220" class="text">React Frontend</text>
+  <text x="190" y="250" class="small">UI + estado</text>
+
+  <rect x="470" y="170" width="260" height="120" class="box"/>
+  <text x="600" y="220" class="text">Go REST API</text>
+  <text x="600" y="250" class="small">GET / POST / PUT / DELETE</text>
+
+  <rect x="880" y="170" width="260" height="120" class="box"/>
+  <text x="1010" y="220" class="text">Store + tasks.json</text>
+  <text x="1010" y="250" class="small">Memória + persistência</text>
+
+  <path d="M320 230 L470 230" class="line"/>
+  <text x="395" y="205" class="small">HTTP / JSON</text>
+  <path d="M730 230 L880 230" class="line"/>
+  <text x="805" y="205" class="small">CRUD</text>
+  <path d="M880 270 L730 270" class="line"/>
+  <path d="M470 270 L320 270" class="line"/>
+</svg>
